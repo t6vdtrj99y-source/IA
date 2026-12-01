@@ -1,0 +1,31 @@
+# Ventura AI
+
+Ventura AI is a neural network built from scratch in Python to explore how individual neurons work together. The current version runs a forward pass through a single layer of three neurons using only Python’s built-in features.
+
+This is a long-term personal project. As I learn new concepts in machine learning, I implement them in Python and build on the previous version, one step at a time.
+
+## How it works
+
+Each neuron receives the same three inputs and has its own weights and bias. It multiplies each input by its weight, adds the products and the bias, then applies the rectified linear unit (ReLU) activation function. ReLU returns zero for negative values and preserves positive values. The script prints the three outputs in layer order.
+
+## Run the example
+
+From the project directory, run the following command with Python 3.
+
+```bash
+python3 Main.py
+```
+
+To experiment, change the input values in `inputs` at the top of `Main.py` and run the script again. Compare the three outputs to see how each neuron’s weights affect its response to the same inputs.
+
+## Roadmap
+
+- [x] Implement an artificial neuron with a weighted sum, bias, and ReLU activation.
+- [x] Combine three neurons into a single layer.
+- [ ] Connect multiple layers.
+- [ ] Add training with backpropagation.
+- [ ] Build a question-answering system.
+
+## Author
+
+Weslei Ventura
